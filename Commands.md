@@ -41,3 +41,9 @@ Usage: `!team [1,2,leave]`
 Permission required: None
 
 Use: Gives the user the Team 1 or Team 2 role, or removes their team role. Team roles allow the user to buzz.
+## !help
+Usage: `!help`
+
+Permission required: None
+
+Use: Sends a link to the bot documentation.
