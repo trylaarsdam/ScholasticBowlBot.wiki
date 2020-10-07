@@ -7,13 +7,13 @@ Use: Clears the past 100 messages in that channel.
 ## !mutechannel
 Usage: `!mutechannel`
 
-Permission required: 'MUTE_MEMBERS'
+Permission required: `MUTE_MEMBERS`
 
 Use: Server mutes everyone in the user's voice channel except users with the role `"Mute Exempt"`
 ## !unmutechannel
 Usage: `!unmutechannel`
 
-Permission required: 'MUTE_MEMBERS'
+Permission required: `MUTE_MEMBERS`
 
 Use: Removes the server mute from everyone in the user's voice channel
 ## !buzz
