@@ -47,3 +47,9 @@ Usage: `!help`
 Permission required: None
 
 Use: Sends a link to the bot documentation.
+## !next
+Usage: `!next`
+
+Permission required: `ADMINISTRATOR`
+
+Use: Mutes the person who was currently talking after buzzing, and moves to the next person in the line of buzzes.
