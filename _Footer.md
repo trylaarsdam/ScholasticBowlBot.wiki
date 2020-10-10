@@ -1,3 +1,3 @@
-[scholastic.toddr.org](http://scholastic.toddr.org)
+[scholastic.toddr.org](https://scholastic.toddr.org)
 
-Copyright (c) 2020 [Todd Rylaarsdam](toddr.org)
+Copyright (c) 2020 [Todd Rylaarsdam](https://toddr.org)
